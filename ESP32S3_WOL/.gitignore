@@ -1,0 +1,12 @@
+config.h
+__pycache__/
+*.py[cod]
+*.exe
+.pio/
+*.bin
+*.elf
+*.rsp
+*.log
+# never commit credentials or captured serial output
+secrets*
+*.token

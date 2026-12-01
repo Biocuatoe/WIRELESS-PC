@@ -1,0 +1,7 @@
+﻿[03:52:30.827] Telegram: wait-time -> start-session
+[03:52:35.762] Telegram: discarded 4 stale queued command(s)
+[03:52:35.767] Telegram: start-session -> polling
+[03:52:35.771] Telegram: session ready (token accepted, polling for commands)
+[03:53:09.506] Status: uptime=60s wifi=connected rssi=-12 ip=192.168.1.8 listeners=7/7 rx=0 accepted=0 rejected=0 (badlen=0 malformed=0 wrongmac=0) relayed=0 relayfail=0 wifidrops=0 lastreason=0 heap=121396
+[03:53:09.522] Telegram: phase=polling creds=yes sessions=1 polls=1 failures=0 denied=0 wakes=0 discarded=4 taskstackfree=14616 | PC=ONLINE probefails=0
+[03:53:09.535] Health: reset="power-on" boots=1 heap=121444 min=110700 largest=104436 stackfree(loop/tg/pcmon)=5692/14616/2016 cpu=80MHz ps=modem-sleep tx=full wifistackrestarts=0 linkreconnects=0 gwping=ok die=32.0C

@@ -1,0 +1,5 @@
+﻿[03:45:30.632] Telegram getMe: network error (HTTP -1)
+[03:45:30.636] Telegram: retry in 60 s
+[03:45:39.644] Status: uptime=600s wifi=connected rssi=-13 ip=192.168.1.8 listeners=7/7 rx=0 accepted=0 rejected=0 (badlen=0 malformed=0 wrongmac=0) relayed=0 relayfail=0 wifidrops=0 lastreason=0 heap=166256
+[03:45:39.658] Telegram: phase=start-session creds=yes sessions=1 polls=0 failures=6 denied=0 wakes=0 discarded=0 taskstackfree=16136 | PC=ONLINE probefails=0
+[03:45:39.669] Health: reset="power-on" boots=1 heap=166256 min=112816 largest=112628 stackfree(loop/tg/pcmon)=5616/16136/1920 cpu=80MHz ps=modem-sleep tx=full wifistackrestarts=0 linkreconnects=0 gwping=ok die=33.0C

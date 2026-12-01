@@ -1,0 +1,6 @@
+﻿[03:36:39.321] Status: uptime=60s wifi=connected rssi=-12 ip=192.168.1.8 listeners=7/7 rx=0 accepted=0 rejected=0 (badlen=0 malformed=0 wrongmac=0) relayed=0 relayfail=0 wifidrops=0 lastreason=0 heap=168292
+[03:36:39.336] Telegram: phase=no-credentials creds=no sessions=0 polls=0 failures=0 denied=0 wakes=0 discarded=0 taskstackfree=18556 | PC=ONLINE probefails=0
+[03:36:39.349] Health: reset="power-on" boots=1 heap=168340 min=161940 largest=159732 stackfree(loop/tg/pcmon)=5684/18556/2016 cpu=80MHz ps=modem-sleep tx=full wifistackrestarts=0 linkreconnects=0 gwping=ok die=29.0C
+[03:37:39.419] Status: uptime=120s wifi=connected rssi=-13 ip=192.168.1.8 listeners=7/7 rx=0 accepted=0 rejected=0 (badlen=0 malformed=0 wrongmac=0) relayed=0 relayfail=0 wifidrops=0 lastreason=0 heap=167164
+[03:37:39.430] Telegram: phase=no-credentials creds=no sessions=0 polls=0 failures=0 denied=0 wakes=0 discarded=0 taskstackfree=18556 | PC=ONLINE probefails=0
+[03:37:39.444] Health: reset="power-on" boots=1 heap=167116 min=161940 largest=155636 stackfree(loop/tg/pcmon)=5616/18556/2016 cpu=80MHz ps=modem-sleep tx=full wifistackrestarts=0 linkreconnects=0 gwping=ok die=29.0C
